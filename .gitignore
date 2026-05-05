@@ -1,0 +1,10 @@
+.env
+__pycache__/
+
+# Flask / Python tooling
+instance/
+.webassets-cache
+
+venv/
+
+migrations/
